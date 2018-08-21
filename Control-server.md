@@ -36,5 +36,5 @@ The RESTful endpoint that controls the connection drain is `/api/v2/device/drain
 
 Two Prometheus metrics are exposed to monitor the drain feature:
 
-* `xmidt_talaria_drain_counter` is the total number of connections that were closed due to a drain since the server was started.
+* `xmidt_talaria_drain_count` is the total number of connections that were closed due to a drain since the server was started.
 * `xmidt_talaria_drain_status` is a gauge indicating whether a drain is running.  This gauge will be `0.0` when no drain job is running, and `1.0` when a drain job is active.
